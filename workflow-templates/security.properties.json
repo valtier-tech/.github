@@ -1,0 +1,6 @@
+{
+  "name": "Valtier security checks",
+  "description": "Free secret scan (gitleaks), dependency audit and Semgrep code scan for every pull request.",
+  "iconName": "octicon shield-check",
+  "categories": ["Security"]
+}
